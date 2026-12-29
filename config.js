@@ -1,4 +1,4 @@
-/ KONFIGURASI WHITE-LABEL (UBAH FILE INI SAAT DEPLOY KE SEKOLAH BARU)
+// KONFIGURASI WHITE-LABEL (UBAH FILE INI SAAT DEPLOY KE SEKOLAH BARU)
 // =========================================================================
 window.APP_CONFIG = {
     APP_NAME: "Absensi SMP 1 Jawa",
